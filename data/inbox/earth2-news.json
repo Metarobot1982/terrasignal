@@ -51,6 +51,24 @@
       "status": "drafted",
       "receivedAt": "2026-11-15T06:20:24Z",
       "draftId": "1571409536168886394"
+    },
+    {
+      "id": 3597,
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T22:00:26+10:00",
+      "title": "Earth 2 Turns 6 – a recap of progress the past 12 months",
+      "url": "https://earth2.io/news/earth-2-turns-6",
+      "summary": "October 2025 – October 2026 A year of building Earth 2 The 12 months from October 2025 through 31 October 2026 were the most productive in Earth 2’s history. We shipped 7 Reality Threads, including bigger releases than in any previous year, some being our biggest to date. Every release in this recap went live […]",
+      "categories": [
+        "News"
+      ],
+      "tags": [
+        "pinned"
+      ],
+      "source": "earth2.io",
+      "status": "drafted",
+      "receivedAt": "2026-11-30T13:04:17Z",
+      "draftId": "1576946988841304099"
     }
   ]
 }

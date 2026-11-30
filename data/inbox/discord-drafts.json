@@ -468,6 +468,29 @@
       "createdAt": "2026-11-24T05:18:11Z",
       "decidedAt": "2026-11-24T15:59:49Z",
       "chronicle": false
+    },
+    {
+      "kind": "earth2.io",
+      "title": "Earth 2 Turns 6 – a recap of progress the past 12 months",
+      "excerpt": "October 2025 – October 2026 A year of building Earth 2 The 12 months from October 2025 through 31 October 2026 were the most productive in Earth 2’s history. We shipped 7 Reality Threads, including bigger releases than in any previous year, some being our biggest to date. Every release in this recap went live […]",
+      "url": "https://earth2.io/news/earth-2-turns-6",
+      "date": "2026-11-30",
+      "grade": "CLEAR",
+      "layer": "digital",
+      "sourceLabel": "earth2.io 공식 기사",
+      "sourceKey": "earth2:3597",
+      "titleKo": "어스2 6주년, 지난 12개월의 기록",
+      "linesKo": [
+        "2025년 10월부터 2026년 10월까지 7개의 리얼리티 스레드가 출시됐어요.",
+        "E2V1은 글로벌 멀티플레이 365일을 넘겼고, 첫 1년 가동률은 99.9% 이상이었어요.",
+        "제작·퀘스트·농사부터 사이드로이드 비행과 Ground Control까지 시스템이 이어졌어요."
+      ],
+      "descKo": "2025년 10월부터 2026년 10월까지 7개의 리얼리티 스레드가 출시됐어요.",
+      "aiDecoded": true,
+      "aiChronicle": true,
+      "draftId": "1576946988841304099",
+      "status": "pending",
+      "createdAt": "2026-11-30T13:04:22Z"
     }
   ]
 }
