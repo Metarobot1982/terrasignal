@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-11-15T23:36:12Z",
+  "updatedAt": "2026-11-30T14:37:16Z",
   "note": "어스2 공식 기사(earth2.io/news) 전체. 한국어 제목과 요약은 원문 첫 부분 기준 AI 요약이며, 정확한 내용은 원문이 기준이에요.",
   "items": [
+    {
+      "id": 3597,
+      "date": "2026-11-30",
+      "layer": "D",
+      "titleKo": "어스2 6주년, 지난 12개월의 기록",
+      "line": "2025년 10월부터 2026년 10월까지 7개의 리얼리티 스레드가 출시됐어요.",
+      "titleEn": "Earth 2 Turns 6 – a recap of progress the past 12 months",
+      "url": "https://earth2.io/news/earth-2-turns-6"
+    },
     {
       "id": 3582,
       "date": "2026-11-15",

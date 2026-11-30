@@ -489,8 +489,10 @@
       "aiDecoded": true,
       "aiChronicle": true,
       "draftId": "1576946988841304099",
-      "status": "pending",
-      "createdAt": "2026-11-30T13:04:22Z"
+      "status": "published",
+      "createdAt": "2026-11-30T13:04:22Z",
+      "decidedAt": "2026-11-30T14:37:16Z",
+      "chronicle": true
     }
   ]
 }

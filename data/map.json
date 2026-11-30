@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T15:59:55Z",
+  "updatedAt": "2026-11-30T14:37:16Z",
   "note": "pins: 지도 핀 / globals: 전역 송출 / countdowns: 곧 열리는 시그널 (endsAt = ISO 시각, 비우면 시각 확인 중)",
   "pins": [
     {
@@ -54,6 +54,16 @@
     }
   ],
   "globals": [
+    {
+      "L": "digital",
+      "g": "CLEAR",
+      "title": "어스2 6주년, 지난 12개월의 기록",
+      "desc": "2025년 10월부터 2026년 10월까지 7개의 리얼리티 스레드가 출시됐어요.",
+      "date": "2026.11.30 · 공식 기사",
+      "url": "https://earth2.io/news/earth-2-turns-6",
+      "key": "earth2:3597",
+      "signal": "e2-3597"
+    },
     {
       "L": "digital",
       "g": "CLEAR",

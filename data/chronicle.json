@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-15T23:36:12Z",
+  "updatedAt": "2026-11-30T14:37:16Z",
   "note": "연대기 = 세계 구조가 바뀐 날만. 반복 카운트다운·시즌 스킨은 넣지 않음. layer R/B/D, date YYYY-MM-DD 또는 YYYY-MM",
   "events": [
     {
@@ -463,6 +463,18 @@
       "url": "https://earth2.io/news/reality-thread-10",
       "key": "earth2:3582",
       "signal": "e2-3582"
+    },
+    {
+      "layer": "D",
+      "date": "2026-11-30",
+      "grade": "CLEAR",
+      "short": "어스2 6주년, 지난 12",
+      "title": "어스2 6주년, 지난 12개월의 기록",
+      "desc": "2025년 10월부터 2026년 10월까지 7개의 리얼리티 스레드가 출시됐어요.",
+      "source": "earth2.io 공식 기사",
+      "url": "https://earth2.io/news/earth-2-turns-6",
+      "key": "earth2:3597",
+      "signal": "e2-3597"
     }
   ]
 }
