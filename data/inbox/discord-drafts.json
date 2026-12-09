@@ -493,6 +493,122 @@
       "createdAt": "2026-11-30T13:04:22Z",
       "decidedAt": "2026-11-30T14:37:16Z",
       "chronicle": true
+    },
+    {
+      "kind": "countdown",
+      "title": "MENTAR STAKER DISCOUNT PERK",
+      "countdown": {
+        "L": "border",
+        "place": "Alaska/US",
+        "cycle": "",
+        "stage": 0,
+        "kind": "스테이커",
+        "phase": 1,
+        "country": {
+          "code": "",
+          "en": "Alaska/US"
+        },
+        "title": "MENTAR STAKER DISCOUNT PERK",
+        "endsAt": "2026-12-10T02:59:59Z",
+        "note": ""
+      },
+      "excerpt": "장소: Alaska/US\n끝나는 시각(UTC): 2026-12-10T02:59:59Z",
+      "url": "",
+      "date": "2026-12-09",
+      "grade": "CLEAR",
+      "layer": "border",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:MENTAR STAKER DISCOUNT PERK:Alaska/US",
+      "draftId": "1580233802293186705",
+      "status": "pending",
+      "createdAt": "2026-12-09T14:45:00Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "Buy Tiles with Essence",
+      "countdown": {
+        "L": "real",
+        "place": "Alaska/US",
+        "cycle": "",
+        "stage": 0,
+        "kind": "에센스타일",
+        "phase": 2,
+        "country": {
+          "code": "",
+          "en": "Alaska/US"
+        },
+        "title": "Buy Tiles with Essence",
+        "endsAt": "2026-12-10T02:59:59Z",
+        "note": ""
+      },
+      "excerpt": "장소: Alaska/US\n끝나는 시각(UTC): 2026-12-10T02:59:59Z",
+      "url": "",
+      "date": "2026-12-09",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:Buy Tiles with Essence:Alaska/US",
+      "draftId": "1580233814188363929",
+      "status": "pending",
+      "createdAt": "2026-12-09T14:45:05Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "T3 Territory Opening",
+      "countdown": {
+        "L": "real",
+        "place": "Brussels-Capital/BE",
+        "cycle": "vote",
+        "stage": 3,
+        "kind": "영토",
+        "phase": 3,
+        "country": {
+          "code": "",
+          "en": "Brussels-Capital/BE"
+        },
+        "title": "T3 Territory Opening",
+        "endsAt": "2026-12-10T16:59:59Z",
+        "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요."
+      },
+      "excerpt": "장소: Brussels-Capital/BE\n끝나는 시각(UTC): 2026-12-10T16:59:59Z\n단계: 3",
+      "url": "",
+      "date": "2026-12-09",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:T3 Territory Opening:Brussels-Capital/BE",
+      "draftId": "1580233836879421674",
+      "status": "pending",
+      "createdAt": "2026-12-09T14:45:09Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "T3 Territory Opening",
+      "countdown": {
+        "L": "real",
+        "place": "Milan, Italy",
+        "cycle": "vote",
+        "stage": 3,
+        "kind": "영토",
+        "phase": 3,
+        "country": {
+          "code": "IT",
+          "en": "Italy"
+        },
+        "title": "T3 Territory Opening",
+        "endsAt": "2026-12-13T22:59:59Z",
+        "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요."
+      },
+      "excerpt": "장소: Milan, Italy\n끝나는 시각(UTC): 2026-12-13T22:59:59Z\n단계: 3",
+      "url": "",
+      "date": "2026-12-09",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:T3 Territory Opening:Milan, Italy",
+      "draftId": "1580233851027062866",
+      "status": "pending",
+      "createdAt": "2026-12-09T14:45:11Z"
     }
   ]
 }
