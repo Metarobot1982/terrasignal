@@ -515,6 +515,15 @@ def aside(dc, cfg, state, drafts):
     reports = []
     for m in dc.messages(ch, after=after, limit=100):
         state['asideLastSeen'] = m['id']
+        body = m.get('content', '')
+        # The routine reports a lost Earth 2 sign-in instead of stalling: tell the operator in the approval room.
+        if '[TS-AUTO]' in body and '로그인 필요' in body:
+            try:
+                dc.post(cfg['approvalChannel'], '⚠️ **어사이드 알림** · 어스2 로그인이 풀려서 카운트다운을 읽지 못했어요. '
+                        '컴퓨터의 Aside 브라우저에서 app.earth2.io에 다시 로그인해 주세요.')
+            except Exception as e:
+                print('login notice failed', e)
+            continue
         reports += parse_report(m)
     if not reports:
         return
