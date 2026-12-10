@@ -644,8 +644,184 @@
       "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
       "sourceKey": "countdown:T3 Territory Opening:Brussels-Capital, Belgium",
       "draftId": "1580453778493153433",
+      "status": "published",
+      "createdAt": "2026-12-10T05:19:06Z",
+      "decidedAt": "2026-12-10T21:02:25Z",
+      "chronicle": false
+    },
+    {
+      "kind": "countdown",
+      "title": "MENTAR STAKER DISCOUNT PERK",
+      "countdown": {
+        "L": "border",
+        "place": "Madrid/ES",
+        "cycle": "",
+        "stage": 0,
+        "kind": "스테이커",
+        "phase": 1,
+        "country": {
+          "code": "",
+          "en": "Madrid/ES"
+        },
+        "title": "MENTAR STAKER DISCOUNT PERK",
+        "endsAt": "2026-12-11T02:59:59Z",
+        "note": ""
+      },
+      "excerpt": "장소: Madrid/ES\n끝나는 시각(UTC): 2026-12-11T02:59:59Z",
+      "url": "",
+      "date": "2026-12-11",
+      "grade": "CLEAR",
+      "layer": "border",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:MENTAR STAKER DISCOUNT PERK:Madrid/ES",
+      "draftId": "1580691195515109569",
       "status": "pending",
-      "createdAt": "2026-12-10T05:19:06Z"
+      "createdAt": "2026-12-10T21:02:31Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "Buy Tiles with Essence",
+      "countdown": {
+        "L": "real",
+        "place": "Madrid/ES",
+        "cycle": "",
+        "stage": 0,
+        "kind": "에센스타일",
+        "phase": 2,
+        "country": {
+          "code": "",
+          "en": "Madrid/ES"
+        },
+        "title": "Buy Tiles with Essence",
+        "endsAt": "2026-12-11T02:59:59Z",
+        "note": ""
+      },
+      "excerpt": "장소: Madrid/ES\n끝나는 시각(UTC): 2026-12-11T02:59:59Z",
+      "url": "",
+      "date": "2026-12-11",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:Buy Tiles with Essence:Madrid/ES",
+      "draftId": "1580691207837978756",
+      "status": "pending",
+      "createdAt": "2026-12-10T21:02:34Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "T3 Territory Opening",
+      "countdown": {
+        "L": "real",
+        "place": "Brussels-Capital, BE",
+        "cycle": "vote",
+        "stage": 3,
+        "kind": "영토",
+        "phase": 3,
+        "country": {
+          "code": "BE",
+          "en": "BE"
+        },
+        "title": "T3 Territory Opening",
+        "endsAt": "2026-12-10T17:00:00Z",
+        "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요."
+      },
+      "excerpt": "장소: Brussels-Capital, BE\n끝나는 시각(UTC): 2026-12-10T17:00:00Z\n단계: 3",
+      "url": "",
+      "date": "2026-12-11",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:T3 Territory Opening:Brussels-Capital, BE",
+      "draftId": "1580691219766583448",
+      "status": "pending",
+      "createdAt": "2026-12-10T21:02:37Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "MENTAR STAKER DISCOUNT PERK",
+      "countdown": {
+        "L": "border",
+        "place": "Madrid, ES",
+        "cycle": "",
+        "stage": 0,
+        "kind": "스테이커",
+        "phase": 1,
+        "country": {
+          "code": "ES",
+          "en": "ES"
+        },
+        "title": "MENTAR STAKER DISCOUNT PERK",
+        "endsAt": "2026-12-11T02:59:59Z",
+        "note": ""
+      },
+      "excerpt": "장소: Madrid, ES\n끝나는 시각(UTC): 2026-12-11T02:59:59Z",
+      "url": "",
+      "date": "2026-12-11",
+      "grade": "CLEAR",
+      "layer": "border",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:MENTAR STAKER DISCOUNT PERK:Madrid, ES",
+      "draftId": "1580691230931685481",
+      "status": "pending",
+      "createdAt": "2026-12-10T21:02:39Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "Buy Tiles with Essence",
+      "countdown": {
+        "L": "real",
+        "place": "Madrid, ES",
+        "cycle": "",
+        "stage": 0,
+        "kind": "에센스타일",
+        "phase": 2,
+        "country": {
+          "code": "ES",
+          "en": "ES"
+        },
+        "title": "Buy Tiles with Essence",
+        "endsAt": "2026-12-11T02:59:59Z",
+        "note": ""
+      },
+      "excerpt": "장소: Madrid, ES\n끝나는 시각(UTC): 2026-12-11T02:59:59Z",
+      "url": "",
+      "date": "2026-12-11",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:Buy Tiles with Essence:Madrid, ES",
+      "draftId": "1580691242742718507",
+      "status": "pending",
+      "createdAt": "2026-12-10T21:02:42Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "T3 Territory Opening",
+      "countdown": {
+        "L": "real",
+        "place": "Gipuzkoa, Spain",
+        "cycle": "vote",
+        "stage": 3,
+        "kind": "영토",
+        "phase": 3,
+        "country": {
+          "code": "ES",
+          "en": "Spain"
+        },
+        "title": "T3 Territory Opening",
+        "endsAt": "2026-12-16T09:59:59Z",
+        "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요."
+      },
+      "excerpt": "장소: Gipuzkoa, Spain\n끝나는 시각(UTC): 2026-12-16T09:59:59Z\n단계: 3",
+      "url": "",
+      "date": "2026-12-11",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:T3 Territory Opening:Gipuzkoa, Spain",
+      "draftId": "1580691255661174816",
+      "status": "pending",
+      "createdAt": "2026-12-10T21:02:46Z"
     }
   ]
 }
