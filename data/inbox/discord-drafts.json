@@ -520,8 +520,10 @@
       "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
       "sourceKey": "countdown:MENTAR STAKER DISCOUNT PERK:Alaska/US",
       "draftId": "1580233802293186705",
-      "status": "pending",
-      "createdAt": "2026-12-09T14:45:00Z"
+      "status": "published",
+      "createdAt": "2026-12-09T14:45:00Z",
+      "decidedAt": "2026-12-10T05:18:51Z",
+      "chronicle": false
     },
     {
       "kind": "countdown",
@@ -549,8 +551,10 @@
       "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
       "sourceKey": "countdown:Buy Tiles with Essence:Alaska/US",
       "draftId": "1580233814188363929",
-      "status": "pending",
-      "createdAt": "2026-12-09T14:45:05Z"
+      "status": "published",
+      "createdAt": "2026-12-09T14:45:05Z",
+      "decidedAt": "2026-12-10T05:18:53Z",
+      "chronicle": false
     },
     {
       "kind": "countdown",
@@ -578,8 +582,10 @@
       "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
       "sourceKey": "countdown:T3 Territory Opening:Brussels-Capital/BE",
       "draftId": "1580233836879421674",
-      "status": "pending",
-      "createdAt": "2026-12-09T14:45:09Z"
+      "status": "published",
+      "createdAt": "2026-12-09T14:45:09Z",
+      "decidedAt": "2026-12-10T05:18:56Z",
+      "chronicle": false
     },
     {
       "kind": "countdown",
@@ -607,8 +613,39 @@
       "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
       "sourceKey": "countdown:T3 Territory Opening:Milan, Italy",
       "draftId": "1580233851027062866",
+      "status": "published",
+      "createdAt": "2026-12-09T14:45:11Z",
+      "decidedAt": "2026-12-10T05:19:00Z",
+      "chronicle": false
+    },
+    {
+      "kind": "countdown",
+      "title": "T3 Territory Opening",
+      "countdown": {
+        "L": "real",
+        "place": "Brussels-Capital, Belgium",
+        "cycle": "vote",
+        "stage": 3,
+        "kind": "영토",
+        "phase": 3,
+        "country": {
+          "code": "BE",
+          "en": "Belgium"
+        },
+        "title": "T3 Territory Opening",
+        "endsAt": "2026-12-10T16:59:59Z",
+        "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요."
+      },
+      "excerpt": "장소: Brussels-Capital, Belgium\n끝나는 시각(UTC): 2026-12-10T16:59:59Z\n단계: 3",
+      "url": "",
+      "date": "2026-12-10",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:T3 Territory Opening:Brussels-Capital, Belgium",
+      "draftId": "1580453778493153433",
       "status": "pending",
-      "createdAt": "2026-12-09T14:45:11Z"
+      "createdAt": "2026-12-10T05:19:06Z"
     }
   ]
 }
