@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:02:47Z",
+  "updatedAt": "2026-12-11T10:53:33Z",
   "note": "pins: 지도 핀 / globals: 전역 송출 / countdowns: 곧 열리는 시그널 (endsAt = ISO 시각, 비우면 시각 확인 중)",
   "pins": [
     {
@@ -225,6 +225,108 @@
       "endsAt": "2026-12-10T16:59:59Z",
       "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요.",
       "key": "countdown:T3 Territory Opening:Brussels-Capital, Belgium",
+      "titleKo": "T3 영토 오픈"
+    },
+    {
+      "L": "border",
+      "place": "Madrid/ES",
+      "cycle": "",
+      "stage": 0,
+      "kind": "스테이커",
+      "phase": 1,
+      "country": {
+        "code": "",
+        "en": "Madrid/ES"
+      },
+      "title": "MENTAR STAKER DISCOUNT PERK",
+      "endsAt": "2026-12-11T02:59:59Z",
+      "note": "공식 배너 · MENTAR STAKER DISCOUNT PERK",
+      "key": "countdown:MENTAR STAKER DISCOUNT PERK:Madrid/ES",
+      "titleKo": "멘타 스테이커 할인 혜택"
+    },
+    {
+      "L": "real",
+      "place": "Madrid/ES",
+      "cycle": "",
+      "stage": 0,
+      "kind": "에센스타일",
+      "phase": 2,
+      "country": {
+        "code": "",
+        "en": "Madrid/ES"
+      },
+      "title": "Buy Tiles with Essence",
+      "endsAt": "2026-12-11T02:59:59Z",
+      "note": "공식 배너 · Buy Tiles with Essence",
+      "key": "countdown:Buy Tiles with Essence:Madrid/ES",
+      "titleKo": "에센스로 타일 구매하기"
+    },
+    {
+      "L": "real",
+      "place": "Brussels-Capital, BE",
+      "cycle": "vote",
+      "stage": 3,
+      "kind": "영토",
+      "phase": 3,
+      "country": {
+        "code": "BE",
+        "en": "BE"
+      },
+      "title": "T3 Territory Opening",
+      "endsAt": "2026-12-10T17:00:00Z",
+      "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요.",
+      "key": "countdown:T3 Territory Opening:Brussels-Capital, BE",
+      "titleKo": "T3 영토 오픈"
+    },
+    {
+      "L": "border",
+      "place": "Madrid, ES",
+      "cycle": "",
+      "stage": 0,
+      "kind": "스테이커",
+      "phase": 1,
+      "country": {
+        "code": "ES",
+        "en": "ES"
+      },
+      "title": "MENTAR STAKER DISCOUNT PERK",
+      "endsAt": "2026-12-11T02:59:59Z",
+      "note": "공식 배너 · MENTAR STAKER DISCOUNT PERK",
+      "key": "countdown:MENTAR STAKER DISCOUNT PERK:Madrid, ES",
+      "titleKo": "멘타 스테이커 할인 혜택"
+    },
+    {
+      "L": "real",
+      "place": "Madrid, ES",
+      "cycle": "",
+      "stage": 0,
+      "kind": "에센스타일",
+      "phase": 2,
+      "country": {
+        "code": "ES",
+        "en": "ES"
+      },
+      "title": "Buy Tiles with Essence",
+      "endsAt": "2026-12-11T02:59:59Z",
+      "note": "공식 배너 · Buy Tiles with Essence",
+      "key": "countdown:Buy Tiles with Essence:Madrid, ES",
+      "titleKo": "에센스로 타일 구매"
+    },
+    {
+      "L": "real",
+      "place": "Gipuzkoa, Spain",
+      "cycle": "vote",
+      "stage": 3,
+      "kind": "영토",
+      "phase": 3,
+      "country": {
+        "code": "ES",
+        "en": "Spain"
+      },
+      "title": "T3 Territory Opening",
+      "endsAt": "2026-12-16T09:59:59Z",
+      "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요.",
+      "key": "countdown:T3 Territory Opening:Gipuzkoa, Spain",
       "titleKo": "T3 영토 오픈"
     }
   ]
