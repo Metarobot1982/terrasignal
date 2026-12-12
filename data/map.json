@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:57:52Z",
+  "updatedAt": "2026-12-12T19:26:47Z",
   "note": "pins: 지도 핀 / globals: 전역 송출 / countdowns: 곧 열리는 시그널 (endsAt = ISO 시각, 비우면 시각 확인 중)",
   "pins": [
     {
@@ -175,6 +175,40 @@
       "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요.",
       "key": "countdown:T3 Territory Opening:Gipuzkoa, Spain",
       "titleKo": "T3 영토 오픈"
+    },
+    {
+      "L": "border",
+      "place": "Tobago/TT",
+      "cycle": "",
+      "stage": 0,
+      "kind": "스테이커",
+      "phase": 1,
+      "country": {
+        "code": "",
+        "en": "Tobago/TT"
+      },
+      "title": "MENTAR STAKER DISCOUNT PERK",
+      "endsAt": "2026-12-12T02:59:59Z",
+      "note": "공식 배너 · MENTAR STAKER DISCOUNT PERK",
+      "key": "countdown:MENTAR STAKER DISCOUNT PERK:Tobago/TT",
+      "titleKo": "멘타 스테이커 할인 혜택"
+    },
+    {
+      "L": "real",
+      "place": "Tobago/TT",
+      "cycle": "",
+      "stage": 0,
+      "kind": "에센스타일",
+      "phase": 2,
+      "country": {
+        "code": "",
+        "en": "Tobago/TT"
+      },
+      "title": "Buy Tiles with Essence",
+      "endsAt": "2026-12-12T02:59:59Z",
+      "note": "공식 배너 · Buy Tiles with Essence",
+      "key": "countdown:Buy Tiles with Essence:Tobago/TT",
+      "titleKo": "에센스로 타일 구매하기"
     }
   ]
 }

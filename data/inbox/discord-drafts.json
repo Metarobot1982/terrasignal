@@ -861,8 +861,10 @@
       "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
       "sourceKey": "countdown:MENTAR STAKER DISCOUNT PERK:Tobago/TT",
       "draftId": "1581158099098538138",
-      "status": "pending",
-      "createdAt": "2026-12-12T03:57:49Z"
+      "status": "published",
+      "createdAt": "2026-12-12T03:57:49Z",
+      "decidedAt": "2026-12-12T19:26:37Z",
+      "chronicle": false
     },
     {
       "kind": "countdown",
@@ -890,8 +892,10 @@
       "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
       "sourceKey": "countdown:Buy Tiles with Essence:Tobago/TT",
       "draftId": "1581158110918344735",
-      "status": "pending",
-      "createdAt": "2026-12-12T03:57:52Z"
+      "status": "published",
+      "createdAt": "2026-12-12T03:57:52Z",
+      "decidedAt": "2026-12-12T19:26:42Z",
+      "chronicle": false
     }
   ]
 }
