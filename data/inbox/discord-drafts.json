@@ -834,6 +834,64 @@
       "createdAt": "2026-12-10T21:02:46Z",
       "decidedAt": "2026-12-11T10:53:24Z",
       "chronicle": false
+    },
+    {
+      "kind": "countdown",
+      "title": "MENTAR STAKER DISCOUNT PERK",
+      "countdown": {
+        "L": "border",
+        "place": "Tobago/TT",
+        "cycle": "",
+        "stage": 0,
+        "kind": "스테이커",
+        "phase": 1,
+        "country": {
+          "code": "",
+          "en": "Tobago/TT"
+        },
+        "title": "MENTAR STAKER DISCOUNT PERK",
+        "endsAt": "2026-12-12T02:59:59Z",
+        "note": ""
+      },
+      "excerpt": "장소: Tobago/TT\n끝나는 시각(UTC): 2026-12-12T02:59:59Z",
+      "url": "",
+      "date": "2026-12-12",
+      "grade": "CLEAR",
+      "layer": "border",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:MENTAR STAKER DISCOUNT PERK:Tobago/TT",
+      "draftId": "1581158099098538138",
+      "status": "pending",
+      "createdAt": "2026-12-12T03:57:49Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "Buy Tiles with Essence",
+      "countdown": {
+        "L": "real",
+        "place": "Tobago/TT",
+        "cycle": "",
+        "stage": 0,
+        "kind": "에센스타일",
+        "phase": 2,
+        "country": {
+          "code": "",
+          "en": "Tobago/TT"
+        },
+        "title": "Buy Tiles with Essence",
+        "endsAt": "2026-12-12T02:59:59Z",
+        "note": ""
+      },
+      "excerpt": "장소: Tobago/TT\n끝나는 시각(UTC): 2026-12-12T02:59:59Z",
+      "url": "",
+      "date": "2026-12-12",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:Buy Tiles with Essence:Tobago/TT",
+      "draftId": "1581158110918344735",
+      "status": "pending",
+      "createdAt": "2026-12-12T03:57:52Z"
     }
   ]
 }
