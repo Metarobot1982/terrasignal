@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:09:06Z",
+  "updatedAt": "2026-12-17T15:42:36Z",
   "note": "pins: 지도 핀 / globals: 전역 송출 / countdowns: 곧 열리는 시그널 (endsAt = ISO 시각, 비우면 시각 확인 중)",
   "pins": [
     {
@@ -127,23 +127,5 @@
       "signal": "ess-q4-25"
     }
   ],
-  "countdowns": [
-    {
-      "L": "real",
-      "place": "Gipuzkoa, Spain",
-      "cycle": "vote",
-      "stage": 3,
-      "kind": "영토",
-      "phase": 3,
-      "country": {
-        "code": "ES",
-        "en": "Spain"
-      },
-      "title": "T3 Territory Opening",
-      "endsAt": "2026-12-16T09:59:36Z",
-      "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요.",
-      "key": "countdown:T3 Territory Opening:Gipuzkoa, Spain",
-      "titleKo": "T3 영토 오픈"
-    }
-  ]
+  "countdowns": []
 }

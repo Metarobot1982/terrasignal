@@ -896,6 +896,148 @@
       "createdAt": "2026-12-12T03:57:52Z",
       "decidedAt": "2026-12-12T19:26:42Z",
       "chronicle": false
+    },
+    {
+      "kind": "countdown",
+      "title": "MENTAR STAKER DISCOUNT PERK",
+      "countdown": {
+        "L": "border",
+        "place": "Saint Helena/SH",
+        "cycle": "",
+        "stage": 0,
+        "kind": "스테이커",
+        "phase": 1,
+        "country": {
+          "code": "",
+          "en": "Saint Helena/SH"
+        },
+        "title": "MENTAR STAKER DISCOUNT PERK",
+        "endsAt": "2026-12-18T03:00:03Z",
+        "note": ""
+      },
+      "excerpt": "장소: Saint Helena/SH\n끝나는 시각(UTC): 2026-12-18T03:00:03Z",
+      "url": "",
+      "date": "2026-12-18",
+      "grade": "CLEAR",
+      "layer": "border",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:MENTAR STAKER DISCOUNT PERK:Saint Helena/SH",
+      "draftId": "1583147359397875755",
+      "status": "pending",
+      "createdAt": "2026-12-17T15:42:26Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "Buy Tiles with Essence",
+      "countdown": {
+        "L": "real",
+        "place": "Saint Helena/SH",
+        "cycle": "",
+        "stage": 0,
+        "kind": "에센스타일",
+        "phase": 2,
+        "country": {
+          "code": "",
+          "en": "Saint Helena/SH"
+        },
+        "title": "Buy Tiles with Essence",
+        "endsAt": "2026-12-18T03:00:03Z",
+        "note": ""
+      },
+      "excerpt": "장소: Saint Helena/SH\n끝나는 시각(UTC): 2026-12-18T03:00:03Z",
+      "url": "",
+      "date": "2026-12-18",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:Buy Tiles with Essence:Saint Helena/SH",
+      "draftId": "1583147370001080384",
+      "status": "pending",
+      "createdAt": "2026-12-17T15:42:29Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "T3 Territory Opening",
+      "countdown": {
+        "L": "real",
+        "place": "Paraíba, Brazil",
+        "cycle": "vote",
+        "stage": 3,
+        "kind": "영토",
+        "phase": 3,
+        "country": {
+          "code": "BR",
+          "en": "Brazil"
+        },
+        "title": "T3 Territory Opening",
+        "endsAt": "2026-12-19T09:00:00Z",
+        "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요."
+      },
+      "excerpt": "장소: Paraíba, Brazil\n끝나는 시각(UTC): 2026-12-19T09:00:00Z\n단계: 3",
+      "url": "",
+      "date": "2026-12-18",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:T3 Territory Opening:Paraíba, Brazil",
+      "draftId": "1583147381350998168",
+      "status": "pending",
+      "createdAt": "2026-12-17T15:42:31Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "T3 Territory Opening",
+      "countdown": {
+        "L": "real",
+        "place": "Oita, Japan",
+        "cycle": "vote",
+        "stage": 1,
+        "kind": "영토",
+        "phase": 3,
+        "country": {
+          "code": "JP",
+          "en": "Japan"
+        },
+        "title": "T3 Territory Opening",
+        "endsAt": "2026-12-22T02:00:00Z",
+        "note": "플레이어 투표로 열리는 영토. 열리면 T3 땅이 해금돼요."
+      },
+      "excerpt": "장소: Oita, Japan\n끝나는 시각(UTC): 2026-12-22T02:00:00Z\n단계: 1",
+      "url": "",
+      "date": "2026-12-18",
+      "grade": "CLEAR",
+      "layer": "real",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:T3 Territory Opening:Oita, Japan",
+      "draftId": "1583147390741782560",
+      "status": "pending",
+      "createdAt": "2026-12-17T15:42:33Z"
+    },
+    {
+      "kind": "countdown",
+      "title": "Territory Voting Totals",
+      "countdown": {
+        "L": "border",
+        "place": "전역",
+        "cycle": "",
+        "stage": 0,
+        "kind": "기타",
+        "phase": 0,
+        "country": null,
+        "title": "Territory Voting Totals",
+        "endsAt": "2026-12-19T00:00:00Z",
+        "note": ""
+      },
+      "excerpt": "장소: 전역\n끝나는 시각(UTC): 2026-12-19T00:00:00Z",
+      "url": "",
+      "date": "2026-12-18",
+      "grade": "CLEAR",
+      "layer": "border",
+      "sourceLabel": "어사이드 수집 · app.earth2.io (로그인 화면)",
+      "sourceKey": "countdown:Territory Voting Totals:전역",
+      "draftId": "1583147400120242270",
+      "status": "pending",
+      "createdAt": "2026-12-17T15:42:36Z"
     }
   ]
 }
