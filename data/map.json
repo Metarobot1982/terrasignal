@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:01:53Z",
+  "updatedAt": "2026-12-22T20:41:20Z",
   "note": "pins: 지도 핀 / globals: 전역 송출 / countdowns: 곧 열리는 시그널 (endsAt = ISO 시각, 비우면 시각 확인 중)",
   "pins": [
     {
@@ -54,6 +54,16 @@
     }
   ],
   "globals": [
+    {
+      "L": "digital",
+      "g": "CLEAR",
+      "title": "챕터 7 리얼리티 스레드 11: 호드 1.0 공개",
+      "desc": "Earth 2 Hordes 1.0이 E2V1에서 48시간 안에 순차 공개돼요.",
+      "date": "2026.12.23 · 공식 기사",
+      "url": "https://earth2.io/news/reality-thread-11",
+      "key": "earth2:3739",
+      "signal": "e2-3739"
+    },
     {
       "L": "digital",
       "g": "CLEAR",
