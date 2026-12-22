@@ -1048,6 +1048,29 @@
       "createdAt": "2026-12-17T15:42:36Z",
       "decidedAt": "2026-12-17T20:01:44Z",
       "chronicle": false
+    },
+    {
+      "kind": "earth2.io",
+      "title": "Chapter 7 – Reality Thread 11 – Release the Hordes!",
+      "excerpt": "Chapter 7 – Reality Thread 11 Release the Hordes!! Zombies, Skeleton Warriors, Rock Golems, Zombie Priests, Knights and Kings are coming to Earth 2! Defend the Mentar solo or with a Squad of up to ten in Earth 2 Hordes 1.0. This is fast paced risk vs reward smash ’em up combat game that operates […]",
+      "url": "https://earth2.io/news/reality-thread-11",
+      "date": "2026-12-23",
+      "grade": "CLEAR",
+      "layer": "digital",
+      "sourceLabel": "earth2.io 공식 기사",
+      "sourceKey": "earth2:3739",
+      "titleKo": "챕터 7 리얼리티 스레드 11: 호드 1.0 공개",
+      "linesKo": [
+        "Earth 2 Hordes 1.0이 E2V1에서 48시간 안에 순차 공개돼요.",
+        "혼자 또는 최대 10명 스쿼드로 멘타를 지키는 전투 게임이에요.",
+        "플레이어 메가시티와 사이드로이드 38종 크리스마스 스킨도 함께 들어와요."
+      ],
+      "descKo": "Earth 2 Hordes 1.0이 E2V1에서 48시간 안에 순차 공개돼요.",
+      "aiDecoded": true,
+      "aiChronicle": true,
+      "draftId": "1584966743263023145",
+      "status": "pending",
+      "createdAt": "2026-12-22T16:12:02Z"
     }
   ]
 }
