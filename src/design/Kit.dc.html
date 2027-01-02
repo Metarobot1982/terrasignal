@@ -158,17 +158,25 @@ a{color:#ffd166}a:hover{color:#ffffff}
 <button type="button" aria-pressed="{{c.on}}" onClick="{{c.go}}" style="min-height: 40px; padding: 0 14px; font-weight: 700; font-size: 13px; border: 2px solid {{c.color}}; background: {{c.bg}}; color: {{c.fg}}; border-radius: 20px">{{c.label}} <span style="font-family: 'Space Mono', monospace; font-size: 11px; opacity: .85">{{c.n}}</span></button>
 </sc-for>
 </div>
+<div role="group" aria-label="들고 갈 무기" style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: -8px 0 22px">
+<span style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 2px; color: #8b90aa; margin-right: 4px">WEAPON · 들고 갈 무기</span>
+<sc-for list="{{weps}}" as="w">
+<button type="button" aria-pressed="{{w.on}}" onClick="{{w.go}}" style="min-height: 38px; padding: 0 14px; font-weight: 700; font-size: 13px; border: 2px dashed {{w.bd}}; background: {{w.bg}}; color: {{w.fg}}">{{w.label}}</button>
+</sc-for>
+</div>
 <p style="margin: 0 0 14px; font-size: 14px; color: #b8b0d8">{{resultLine}}</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 18px">
 <sc-for list="{{shown}}" as="r" hint-placeholder-count="6">
 <article class="win" style="position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 10px; padding: 0 0 14px; background: rgba(18,12,44,.94); border: 2px solid {{r.color}}; box-shadow: 0 0 0 4px #0a0716, 5px 5px 0 4px #000">
 <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 14px; background: {{r.color}}; color: #0a0716; font-weight: 900; font-size: 12px"><span>{{r.catLabel}}</span><span style="font-family: 'Space Mono', monospace">{{r.durLabel}}</span></div>
-<div style="padding: 0 14px"><b style="font-size: 19px; line-height: 1.3">{{r.ko}}</b><div style="font-family: 'Space Mono', monospace; font-size: 11px; color: #a99bd0; margin-top: 2px">{{r.en}}</div></div>
+<div style="display: flex; gap: 12px; align-items: center; padding: 0 14px">
+<svg aria-hidden="true" width="58" height="58" viewBox="0 0 48 48" style="flex: none"><rect x="2" y="2" width="44" height="44" rx="10" fill="#0a0716" stroke="{{r.color}}" stroke-width="2"></rect><circle cx="24" cy="24" r="15" fill="{{r.color}}" opacity=".14"></circle><path d="{{r.glyph}}" fill="none" stroke="{{r.color}}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<div style="min-width: 0"><b style="font-size: 19px; line-height: 1.3">{{r.ko}}</b><div style="font-family: 'Space Mono', monospace; font-size: 11px; color: #a99bd0; margin-top: 2px">{{r.en}}</div></div></div>
 <p style="margin: 0; padding: 0 14px; font-size: 14px; line-height: 1.55; color: #eef0f7">{{r.effect}}</p>
 <div style="padding: 0 14px; font-size: 12px; color: #b8b0d8">무기 · {{r.weapon}}</div>
 <div style="display: flex; flex-wrap: wrap; gap: 6px; padding: 0 14px">
 <sc-for list="{{r.ing}}" as="g">
-<button type="button" onClick="{{g.pick}}" title="{{g.title}}" style="min-height: 32px; padding: 0 10px; font-size: 12px; font-weight: 700; color: #ffffff; background: rgba(255,255,255,.06); border: 1px {{g.bstyle}} rgba(255,255,255,.35); border-radius: 16px">{{g.name}}{{g.mark}} <span style="font-family: 'Space Mono', monospace; color: #ffd23f">×{{g.n}}</span></button>
+<button type="button" onClick="{{g.pick}}" title="{{g.title}}" style="min-height: 32px; padding: 0 10px; font-size: 12px; font-weight: 700; color: #ffffff; background: rgba(255,255,255,.06); border: 1px {{g.bstyle}} rgba(255,255,255,.35); border-radius: 16px; display: inline-flex; align-items: center; gap: 5px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path d="{{g.icon}}" fill="none" stroke="{{g.ic}}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>{{g.name}}{{g.mark}} <span style="font-family: 'Space Mono', monospace; color: #ffd23f">×{{g.n}}</span></button>
 </sc-for>
 </div>
 <sc-if value="{{r.hasNote}}"><p style="margin: 0 14px; padding: 8px 10px; font-size: 12px; line-height: 1.5; color: #ffe14d; border: 1px dashed #ffe14d">{{r.note}}</p></sc-if>
@@ -219,6 +227,7 @@ a{color:#ffd166}a:hover{color:#ffffff}
 <sc-for list="{{needs}}" as="n">
 <li><button type="button" onClick="{{n.toggle}}" aria-pressed="{{n.got}}" style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 6px; text-align: left; color: {{n.fg}}; background: transparent; border: 0; border-bottom: 1px solid rgba(255,255,255,.08)">
 <span aria-hidden="true" style="width: 24px; height: 24px; display: grid; place-items: center; flex: none; border: 2px solid {{n.box}}; background: {{n.boxBg}}; color: #0a0716; font-weight: 900; font-size: 14px">{{n.check}}</span>
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" style="flex: none"><path d="{{n.icon}}" fill="none" stroke="{{n.ic}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
 <span style="flex: 1; font-size: 15px; font-weight: 700; text-decoration: {{n.strike}}">{{n.name}}{{n.mark}}</span>
 <span style="font-size: 12px; color: #a99bd0">{{n.used}}</span>
 <b style="font-family: 'Space Mono', monospace; font-size: 17px; color: #ffd23f; min-width: 44px; text-align: right">×{{n.n}}</b>
@@ -283,7 +292,7 @@ class Component extends DCLogic {
     super(props);
     var cart = {}, got = {};
     try { cart = JSON.parse(localStorage.getItem('ts-kit-cart') || '{}') || {}; got = JSON.parse(localStorage.getItem('ts-kit-got') || '{}') || {}; } catch (e) {}
-    this.state = { tab: 'dex', cat: 'all', q: '', cart: cart, got: got };
+    this.state = { tab: 'dex', cat: 'all', wep: 'all', q: '', cart: cart, got: got };
   }
   save() { try { localStorage.setItem('ts-kit-cart', JSON.stringify(this.state.cart)); localStorage.setItem('ts-kit-got', JSON.stringify(this.state.got)); } catch (e) {} }
   afterRender(root) {
@@ -298,10 +307,31 @@ class Component extends DCLogic {
     var D = (this.data && this.data.recipes) || { recipes: [], notes: [], source: '', updated: '' };
     var R = D.recipes || [];
     var CAT = { instant: ['즉시 회복', '#ffd23f'], sustain: ['지속 버프', '#2fe6c8'], attack: ['공격', '#ff2fb0'], defense: ['방어', '#7d6bff'], move: ['이동', '#ff9f1c'] };
+    var GLYPH = { instant: 'M24 35 C12 27 10 20 14 16 C18 12 22 14 24 18 C26 14 30 12 34 16 C38 20 36 27 24 35 Z',
+      sustain: 'M12 30 C16 30 18 18 24 18 C30 18 32 30 36 30 M14 36 L34 36 M24 12 L24 16',
+      attack: 'M24 10 L28 20 L36 21 L30 27 L32 36 L24 31 L16 36 L18 27 L12 21 L20 20 Z',
+      defense: 'M24 10 L35 14 L34 25 C33 31 29 35 24 38 C19 35 15 31 14 25 L13 14 Z',
+      move: 'M12 30 L22 30 L18 38 L36 18 L26 18 L30 10 Z' };
+    var IC = { leaf: ['M5 19 C5 9 12 4 20 4 C20 12 15 19 5 19 Z M5 19 L13 11', '#7ee081'],
+      veg: ['M12 7 C17 7 19 11 19 14 C19 18 16 21 12 21 C8 21 5 18 5 14 C5 11 7 7 12 7 Z M12 7 L12 3 M12 5 L15 3', '#ff8a5c'],
+      berry: ['M8 15 A3.5 3.5 0 1 0 8.01 15 M16 15 A3.5 3.5 0 1 0 16.01 15 M12 9 A3.5 3.5 0 1 0 12.01 9 M12 5 L14 2', '#ff4d8d'],
+      herb: ['M12 21 L12 11 M12 11 A3 3 0 1 0 12.01 11 M12 14 C9 14 7 12 7 10 M12 14 C15 14 17 12 17 10', '#c29bff'],
+      grain: ['M12 22 L12 4 M12 8 L8 6 M12 8 L16 6 M12 12 L8 10 M12 12 L16 10 M12 16 L8 14 M12 16 L16 14', '#ffd166'],
+      root: ['M8 4 L16 4 L14 10 C14 14 13 18 12 21 C11 18 10 14 10 10 Z M10 10 L7 13 M14 10 L17 14', '#f4a259'],
+      spice: ['M12 3 L19 7 L19 15 L12 19 L5 15 L5 7 Z M12 3 L12 19 M5 7 L19 15', '#e8ecff'],
+      baked: ['M4 13 C4 8 8 6 12 6 C16 6 20 8 20 13 L20 18 L4 18 Z M9 10 L10 13 M14 10 L15 13', '#e0b07a'],
+      meat: ['M7 17 C3 13 5 6 11 5 C17 4 21 9 19 14 C17 18 11 20 7 17 Z M11 11 A2 2 0 1 0 11.01 11', '#ff6b6b'] };
+    var KIND = { '상추': 'leaf', '근대': 'leaf', '오이': 'veg', '토마토': 'veg', '붉은 파프리카': 'veg', '양파': 'veg', '당근': 'veg', '감자': 'veg', '비트': 'veg', '순무': 'veg',
+      '딸기': 'berry', '라즈베리': 'berry', '체리': 'berry', '노란 열매': 'berry', '캐모마일': 'herb', '라벤더': 'herb', '에키네시아': 'herb', '딜': 'herb', '세이지 잎': 'herb', '민트 잎': 'herb',
+      '귀리': 'grain', '밀': 'grain', '흰 곡물': 'grain', '쌀': 'grain', '황금 뿌리': 'root', '생강': 'root', '소금': 'spice', '꿀': 'spice', '빵': 'baked', '반죽': 'baked', '콩 요리': 'baked', '고기': 'meat' };
+    function icon(nm) { return IC[KIND[nm]] || IC.spice; }
     var byId = {}; R.forEach(function (r) { byId[r.id] = r; });
     var q = (S.q || '').trim().toLowerCase();
     function match(r) {
       if (S.cat !== 'all' && r.cat !== S.cat) return false;
+      if (S.wep === 'spear' && r.weapon.indexOf('Spear') < 0) return false;
+      if (S.wep === 'wand' && r.weapon.indexOf('Ice Wand') < 0) return false;
+      if (S.wep === 'any' && r.weapon.indexOf('Spear') < 0 && r.weapon.indexOf('Ice Wand') < 0 && r.weapon !== '즉시') return false;
       if (!q) return true;
       if ((r.ko + ' ' + r.en + ' ' + r.effect).toLowerCase().indexOf(q) > -1) return true;
       return r.ing.some(function (g) { return g.name.toLowerCase().indexOf(q) > -1; });
@@ -314,10 +344,10 @@ class Component extends DCLogic {
     var shown = R.filter(match).map(function (r) {
       var c = CAT[r.cat] || ['기타', '#8b90aa'];
       return { ko: r.ko, en: r.en, effect: r.effect, weapon: r.weapon, color: c[1], catLabel: c[0],
-        durLabel: r.dur ? r.dur + '초' : '즉시', hasNote: !!r.note, note: r.note || '',
+        durLabel: r.dur ? r.dur + '초' : '즉시', glyph: GLYPH[r.cat] || GLYPH.sustain, hasNote: !!r.note, note: r.note || '',
         inBasket: !!S.cart[r.id], count: S.cart[r.id] || 0,
         add: function () { setCart(r.id, 1); },
-        ing: r.ing.map(function (g) { return { name: g.name, n: g.n, mark: g.guess ? '?' : '', bstyle: g.guess ? 'dashed' : 'solid',
+        ing: r.ing.map(function (g) { return { icon: icon(g.name)[0], ic: icon(g.name)[1], name: g.name, n: g.n, mark: g.guess ? '?' : '', bstyle: g.guess ? 'dashed' : 'solid',
           title: g.guess ? '이름 추정 · 눌러서 이 재료가 들어가는 요리 찾기' : '눌러서 이 재료가 들어가는 요리 찾기',
           pick: function () { self.setState({ q: g.name, cat: 'all' }); } }; }) };
     });
@@ -327,6 +357,8 @@ class Component extends DCLogic {
         n: c[0] === 'all' ? R.length : R.filter(function (r) { return r.cat === c[0]; }).length,
         go: function () { self.setState({ cat: c[0] }); } };
     });
+    var weps = [['all', '상관없이'], ['spear', '창 (Spear)'], ['wand', '얼음 지팡이 (Ice Wand)']].map(function (w) { var on = S.wep === w[0];
+      return { label: w[1], on: on, bd: on ? '#ffd23f' : 'rgba(255,255,255,.35)', bg: on ? 'rgba(255,210,63,.16)' : 'transparent', fg: on ? '#ffd23f' : '#d6d0f0', go: function () { self.setState({ wep: w[0] }); } }; });
     var cartIds = Object.keys(S.cart).filter(function (id) { return byId[id]; });
     var nDish = 0, need = {}, used = {}, guess = {};
     var cart = cartIds.map(function (id) {
@@ -340,7 +372,7 @@ class Component extends DCLogic {
     var needs = names.map(function (nm) {
       var g = !!S.got[nm]; if (g) gotN++;
       var u = used[nm]; var ul = u.length > 2 ? u.slice(0, 2).join(', ') + ' 외 ' + (u.length - 2) : u.join(', ');
-      return { name: nm, n: need[nm], mark: guess[nm] ? '?' : '', got: g, used: ul,
+      return { icon: icon(nm)[0], ic: icon(nm)[1], name: nm, n: need[nm], mark: guess[nm] ? '?' : '', got: g, used: ul,
         check: g ? '✓' : '', box: g ? '#2fe6c8' : 'rgba(255,255,255,.45)', boxBg: g ? '#2fe6c8' : 'transparent',
         fg: g ? '#8b90aa' : '#ffffff', strike: g ? 'line-through' : 'none',
         toggle: function () { var o = Object.assign({}, S.got); if (o[nm]) delete o[nm]; else o[nm] = 1; self.state.got = o; self.save(); self.setState({}); } };
@@ -358,7 +390,7 @@ class Component extends DCLogic {
       source: D.source || '', notes: D.notes || [],
       tabs: tabs, tabDex: S.tab === 'dex', tabCart: S.tab === 'cart', tabSoon: S.tab === 'jewel' || S.tab === 'map',
       soonColor: so[0], soonTitle: so[1], soonText: so[2],
-      cats: cats, shown: shown, noResult: R.length > 0 && shown.length === 0, hasQ: !!q,
+      cats: cats, weps: weps, shown: shown, noResult: R.length > 0 && shown.length === 0, hasQ: !!q,
       resultLine: R.length ? ('요리 ' + shown.length + '개' + (q ? ' · "' + S.q + '" 검색' : '') + ' · 재료 칩을 누르면 그 재료가 들어가는 요리만 보여요') : '레시피를 불러오는 중이에요…',
       clearQ: function () { self.setState({ q: '' }); },
       cart: cart, cartEmpty: cart.length === 0, cartFull: cart.length > 0, cartDishes: nDish + '개',
