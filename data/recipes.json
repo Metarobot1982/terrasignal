@@ -1,0 +1,880 @@
+{
+ "updated": "2026-12-30",
+ "source": "운영자가 E2V1에서 찍은 요리 레시피 스크린샷 28장(2026-12-30 기준)",
+ "notes": [
+  "재료 이름은 아이콘을 보고 붙인 이름이라 '추정' 표시가 있는 건 실제 게임 이름과 다를 수 있어요.",
+  "요리 한국어 이름은 TERRASIGNAL이 옮긴 이름이에요. 공식 한국어 이름이 아니에요.",
+  "E2V1은 프리알파라 레시피와 수치가 예고 없이 바뀔 수 있어요."
+ ],
+ "recipes": [
+  {
+   "id": "r01",
+   "en": "Garden Salad",
+   "ko": "가든 샐러드",
+   "cat": "sustain",
+   "effect": "무기 피해의 1%를 스태미나로 회복",
+   "dur": 150,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "상추",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "오이",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "토마토",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "꿀",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "en": "Berry Bowl",
+   "ko": "베리 볼",
+   "cat": "sustain",
+   "effect": "무기로 피해를 줄 때마다 HP +1",
+   "dur": 150,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "딸기",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "라즈베리",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "소금",
+     "n": 1,
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "r03",
+   "en": "Dill Toast",
+   "ko": "딜 토스트",
+   "cat": "sustain",
+   "effect": "공격 스태미나 소모 25% 감소",
+   "dur": 150,
+   "weapon": "Spear",
+   "ing": [
+    {
+     "name": "빵",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "황금 뿌리",
+     "n": 1,
+     "guess": true
+    },
+    {
+     "name": "딜",
+     "n": 2,
+     "guess": true
+    },
+    {
+     "name": "꿀",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r04",
+   "en": "Herb Tea",
+   "ko": "허브차",
+   "cat": "sustain",
+   "effect": "마나 재생 +50%",
+   "dur": 150,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "캐모마일",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "라벤더",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "소금",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r05",
+   "en": "Hearty Broth",
+   "ko": "든든한 수프",
+   "cat": "instant",
+   "effect": "HP 50 또는 최대 HP 35% 중 큰 값 회복",
+   "dur": null,
+   "weapon": "즉시",
+   "ing": [
+    {
+     "name": "양파",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "당근",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "감자",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "세이지 잎",
+     "n": 1,
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "r06",
+   "en": "Stamina Surge",
+   "ko": "스태미나 서지",
+   "cat": "instant",
+   "effect": "스태미나 완전 회복",
+   "dur": null,
+   "weapon": "즉시",
+   "ing": [
+    {
+     "name": "귀리",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "황금 뿌리",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "소금",
+     "n": 2,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r07",
+   "en": "Mana Surge",
+   "ko": "마나 서지",
+   "cat": "instant",
+   "effect": "마나 완전 회복",
+   "dur": null,
+   "weapon": "즉시",
+   "ing": [
+    {
+     "name": "라벤더",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "캐모마일",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "에키네시아",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "소금",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r08",
+   "en": "Jelly Cubes",
+   "ko": "젤리 큐브",
+   "cat": "defense",
+   "effect": "넉백 방어 +25",
+   "dur": 90,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "소금",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "노란 열매",
+     "n": 3,
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "r09",
+   "en": "Espresso Shot",
+   "ko": "에스프레소 샷",
+   "cat": "move",
+   "effect": "이동 속도 +20%",
+   "dur": 75,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "귀리",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "소금",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "en": "Iron Root Stew",
+   "ko": "강철 뿌리 스튜",
+   "cat": "defense",
+   "effect": "받는 피해 15% 감소",
+   "dur": 180,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "감자",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "근대",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "순무",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "양파",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "꿀",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "en": "Pepper Carrot Roast",
+   "ko": "피망 당근 구이",
+   "cat": "attack",
+   "effect": "관통 피해 +25%",
+   "dur": 150,
+   "weapon": "Spear",
+   "ing": [
+    {
+     "name": "붉은 파프리카",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "비트",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "당근",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "세이지 잎",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "꿀",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "en": "Quake Loaf",
+   "ko": "지진 빵",
+   "cat": "attack",
+   "effect": "둔기 피해 +40%",
+   "dur": 120,
+   "weapon": "맞는 무기 없음",
+   "ing": [
+    {
+     "name": "반죽",
+     "n": 1,
+     "guess": true
+    },
+    {
+     "name": "귀리",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "감자",
+     "n": 2,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "en": "Cucumber Cooler",
+   "ko": "오이 쿨러",
+   "cat": "move",
+   "effect": "이동 속도 +15%, 스태미나 +3/s",
+   "dur": 150,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "오이",
+     "n": 3,
+     "guess": false
+    },
+    {
+     "name": "민트 잎",
+     "n": 1,
+     "guess": true
+    },
+    {
+     "name": "소금",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "en": "Ember Stew",
+   "ko": "불씨 스튜",
+   "cat": "attack",
+   "effect": "화염 피해 +30%",
+   "dur": 150,
+   "weapon": "맞는 무기 없음",
+   "ing": [
+    {
+     "name": "생강",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "붉은 파프리카",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "비트",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "고기",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "꿀",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "en": "Frost Brew",
+   "ko": "서리 음료",
+   "cat": "attack",
+   "effect": "얼음 피해 +30%",
+   "dur": 150,
+   "weapon": "Ice Wand",
+   "ing": [
+    {
+     "name": "오이",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "노란 열매",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "체리",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "캐모마일",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "소금",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "en": "Steel-Cut Oats",
+   "ko": "거칠게 빻은 귀리",
+   "cat": "attack",
+   "effect": "총 재장전 속도 +40%",
+   "dur": 150,
+   "weapon": "맞는 무기 없음",
+   "ing": [
+    {
+     "name": "흰 곡물",
+     "n": 1,
+     "guess": true
+    },
+    {
+     "name": "밀",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "귀리",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "en": "Heavy Dumplings",
+   "ko": "묵직한 만두",
+   "cat": "defense",
+   "effect": "넉백 방어 +30, 임시 최대 HP +40",
+   "dur": 150,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "반죽",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "감자",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "양파",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "꿀",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "en": "Spring Rolls",
+   "ko": "스프링롤",
+   "cat": "attack",
+   "effect": "넉백 +35%",
+   "dur": 120,
+   "weapon": "Spear",
+   "ing": [
+    {
+     "name": "반죽",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "상추",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "당근",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "오이",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "꿀",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "en": "Stone Porridge",
+   "ko": "돌 죽",
+   "cat": "defense",
+   "effect": "넉백 방어 +50",
+   "dur": 180,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "흰 곡물",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "귀리",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "순무",
+     "n": 2,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "en": "Ginger Fire Curry",
+   "ko": "생강 불 카레",
+   "cat": "attack",
+   "effect": "피해 +25%, 점화 확률 +30",
+   "dur": 150,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "쌀",
+     "n": 1,
+     "guess": true
+    },
+    {
+     "name": "생강",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "붉은 파프리카",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "양파",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "고기",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "en": "Sage Wisdom Risotto",
+   "ko": "세이지 지혜 리소토",
+   "cat": "sustain",
+   "effect": "최대 마나 +40, 마나 +3/s",
+   "dur": 210,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "세이지 잎",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "쌀",
+     "n": 1,
+     "guess": true
+    },
+    {
+     "name": "근대",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "라벤더",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "꿀",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "en": "Echinacea Elixir",
+   "ko": "에키네시아 엘릭서",
+   "cat": "defense",
+   "effect": "받는 피해 30% 감소",
+   "dur": 210,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "에키네시아",
+     "n": 3,
+     "guess": false
+    },
+    {
+     "name": "생강",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "라즈베리",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "체리",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "소금",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "en": "Hunter's Berry Pie",
+   "ko": "사냥꾼의 베리 파이",
+   "cat": "sustain",
+   "effect": "총 피해의 2% 회복, 이동 속도 +15%",
+   "dur": 150,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "반죽",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "체리",
+     "n": 3,
+     "guess": true
+    },
+    {
+     "name": "노란 열매",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "소금",
+     "n": 1,
+     "guess": false
+    }
+   ],
+   "note": "원본 스크린샷 정리표에 체리가 두 번(2개+1개) 적혀 있어 합쳐 3개로 적었어요. 게임에서 다시 확인이 필요해요."
+  },
+  {
+   "id": "r24",
+   "en": "Storm Brew",
+   "ko": "폭풍 음료",
+   "cat": "attack",
+   "effect": "번개 피해 +25%, 마나 흡수 +5%",
+   "dur": 180,
+   "weapon": "Spear / Ice Wand",
+   "ing": [
+    {
+     "name": "에키네시아",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "생강",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "소금",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "근대",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "en": "Full Feast",
+   "ko": "푸짐한 만찬",
+   "cat": "instant",
+   "effect": "HP·스태미나·마나·허기 완전 회복, 5초 무적",
+   "dur": null,
+   "weapon": "즉시",
+   "ing": [
+    {
+     "name": "빵",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "콩 요리",
+     "n": 1,
+     "guess": true
+    },
+    {
+     "name": "양파",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "토마토",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "체리",
+     "n": 2,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "en": "Sharpshooter's Preserve",
+   "ko": "명사수의 절임",
+   "cat": "attack",
+   "effect": "관통 피해 +25%, 연사 속도 +25%",
+   "dur": 180,
+   "weapon": "Spear",
+   "ing": [
+    {
+     "name": "당근",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "생강",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "황금 뿌리",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "라즈베리",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "소금",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "en": "Steady Hands Brew",
+   "ko": "흔들림 없는 손 음료",
+   "cat": "attack",
+   "effect": "연사 속도 +25%, 총 재장전 속도 +25%",
+   "dur": 120,
+   "weapon": "맞는 무기 없음",
+   "ing": [
+    {
+     "name": "캐모마일",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "귀리",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "에키네시아",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "소금",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "en": "Chili Con Carnage",
+   "ko": "칠리 콘 카니지",
+   "cat": "attack",
+   "effect": "근접 기본 공격 속도 +15%, 점화 +30, 밀치기 +25%",
+   "dur": 150,
+   "weapon": "Spear",
+   "ing": [
+    {
+     "name": "붉은 파프리카",
+     "n": 3,
+     "guess": false
+    },
+    {
+     "name": "생강",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "토마토",
+     "n": 2,
+     "guess": false
+    },
+    {
+     "name": "양파",
+     "n": 1,
+     "guess": false
+    },
+    {
+     "name": "꿀",
+     "n": 1,
+     "guess": false
+    }
+   ]
+  }
+ ]
+}

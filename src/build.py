@@ -22,6 +22,7 @@ PAGES = {
     'SignalDive.dc.html': ('dive.html', '시그널 다이브 · TERRASIGNAL', '신호를 따라 좌표로. 하나의 좌표, 두 개의 지구.'),
     'Guide.dc.html': ('guide.html', '수신 가이드 · TERRASIGNAL', '디지털 지구에서 살아가는 법. 아이템과 시스템을 모은 살아있는 도감.'),
     'GuideItem.dc.html': ('item.html', '백팩 · 수신 가이드 · TERRASIGNAL', '백팩을 만드는 순서와 재료, 주의할 점.'),
+    'Kit.dc.html': ('kit.html', '필드 키트 · TERRASIGNAL', '디지털 지구로 떠나기 전 펼쳐 보는 준비표. 요리 도감과 장보기 계산기.'),
     'Chronicle.dc.html': ('chronicle.html', '개척 연대기 · TERRASIGNAL', '디지털 지구가 깨어난 날부터의 기록.'),
     'Prologue.dc.html': ('prologue.html', '프롤로그 · TERRASIGNAL', '지구는 하나뿐이라고 믿었다. TERRASIGNAL의 프롤로그.'),
 }
@@ -41,6 +42,7 @@ DATA = {
     'Main.dc.html': {'signals': 'data/signals.json', 'map': 'data/map.json'},
     'RxDetail.dc.html': {'signals': 'data/signals.json'},
     'SignalMap.dc.html': {'map': 'data/map.json'},
+    'Kit.dc.html': {'recipes': 'data/recipes.json'},
     'Chronicle.dc.html': {'chronicle': 'data/chronicle.json', 'archive': 'data/archive.json'},
 }
 
@@ -66,6 +68,7 @@ LINK_RULES = [
     ('제보 보내기', 'index.html#tx-you'),
     ('{{it.name}}', 'item.html'),
     ('제작과 아이템 가이드', 'guide.html'),
+    ('필드 키트 열기', 'kit.html'),
 ]
 
 EXTRA_CSS = """
